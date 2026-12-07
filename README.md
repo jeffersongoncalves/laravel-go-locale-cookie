@@ -2,6 +2,10 @@
 
 # Laravel Go Locale Cookie
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-locale-cookie?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-locale-cookie/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-locale-cookie/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-locale-cookie?style=flat-square)](LICENSE.md)
+
 Cookie-based locale for [Laravel for Go](https://go.laravel.com):
 
 - a web middleware that resolves each request's locale (cookie, then fallback; only supported values) into the request context;
